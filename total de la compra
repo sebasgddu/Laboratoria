@@ -1,0 +1,11 @@
+Algoritmo calculareltotaldelacompra
+	Definir precio Como Real
+	Definir  cantidad Como Real
+	Definir total Como Real
+    Escribir 'Ingrese precio de la compra'
+	Leer precio
+	Escribir 'Ingrese cantidad de la compra'
+	Leer compra
+	total  <- precio * cantidad
+	Escribir 'total de la compra:' , total
+	FinAlgoritmo
