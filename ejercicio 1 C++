@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main()  {
+
+    //Declaración de variables
+    double base;
+    double altura;
+    double area;
+
+    // Emtrada de datos
+   cout << "Ingrese la base" ;
+   cin >> base ;
+   cout << "Ingrese la altura";
+   cin >> altura ;
+    //Proceso
+    area = base * altura ;
+    //Salida
+    cout<< "area del triangulo"
+        <<area << endl ;
+ return 0;
+    }
+
