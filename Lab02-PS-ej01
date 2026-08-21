@@ -1,1 +1,11 @@
-
+Algoritmo Areadeunrectangulo
+	Definir base Como Real
+	Definir  altura Como Real
+	Definir area Como Real
+    Escribir 'Ingrese base del reactangulo'
+	Leer base
+	Escribir 'Ingrese la altura del reactangulo'
+	area  <- base * altura
+	Escribir 'base del reactangulo:' , base
+	
+FinAlgoritmo
